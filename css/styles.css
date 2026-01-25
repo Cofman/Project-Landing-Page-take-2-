@@ -11,7 +11,7 @@ body {
 header {
     display: flex;
     justify-content: space-between;
-    width: 1100px;
+    width: 1030px;
     color: #F9FAF8;
     padding: 22px;
 }
@@ -40,4 +40,62 @@ ul {
     padding: 0;
     list-style-type: none;
     gap: 22px;
+}
+
+footer {
+    display: flex;
+    color: #F9FAF8;
+    margin: 0;
+    padding: 26px;
+    font-size: 18px;
+}
+
+.first {
+    display: flex;
+    width: 1030px;
+    justify-content: space-between;
+    padding: 100px;
+    margin: 0;
+    gap: 45px;
+}
+
+.first .left {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    color: #e5e7eb;
+    max-width: 450px;
+    font-size: 18px;
+    gap: 8px;
+}
+
+.big {
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+button {
+    width: 125px;
+    height: 35px;
+    background-color: #3882f6;
+    color: #F9FAF8;
+    border: 0;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+button:hover {
+    background-color: #75aaff;
+}
+
+.first .right {
+    display: flex;
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.301);
+    color: #F9FAF8;
+    font-size: 18px;
+    justify-content: center;
+    align-items: center;
 }
