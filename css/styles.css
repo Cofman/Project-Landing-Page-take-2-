@@ -26,6 +26,7 @@ header .right {
 }
 
 a {
+    transition: all .2s linear;
     text-decoration: 0;
     color: #f9faf8e2;
 }
@@ -69,24 +70,26 @@ footer {
     gap: 8px;
 }
 
-.big {
+.first .big {
     color: #F9FAF8;
     font-size: 48px;
     font-weight: 900;
 }
 
-button {
-    width: 125px;
-    height: 35px;
+.left a {
+    display: flex;
+    justify-content: center;
+    width: 100px;
     background-color: #3882f6;
     color: #F9FAF8;
-    border: 0;
+    padding: 8px 15px;
     border-radius: 8px;
     font-size: 18px;
     font-weight: 900;
+    transition: all .2s linear;
 }
 
-button:hover {
+.left a:hover {
     background-color: #75aaff;
 }
 
@@ -98,4 +101,44 @@ button:hover {
     font-size: 18px;
     justify-content: center;
     align-items: center;
+}
+
+.second {
+    width: 1030px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    font-size: 17px;
+    margin-top: 34px;
+    padding: 0px 40px 40px 100px;
+}
+
+.second .up {
+    font-size: 36px;
+    font-weight: 900;
+    padding: 50px;
+}
+
+.second .down {
+    display: flex;
+    gap: 46px;
+    justify-content: center;
+    width: 800px;
+    text-align: center;
+}
+
+.second .box {
+    width: 160px;
+    height: 160px;
+    border: solid #3882f6 4px;
+    border-radius: 12px;
+}
+
+.second .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: rgb(79, 79, 79);
 }
